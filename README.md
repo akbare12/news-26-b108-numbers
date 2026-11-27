@@ -44,7 +44,7 @@ strip · sources footer.
   map land clipped to the map box, all dots on land, labels clear of dots.
 - `main.py` — stdlib-only entrypoint: copies `entry.png` to
   `$MAKEFUN_OUTPUT_DIR/entry.png` and verifies size, dimensions and sha256.
-- `badge.svg`, `rank.svg`, `reward.svg` — make.fun badges for this entry.
+- Live make.fun badges (linked at the top of this README).
 
 ## Run
 
