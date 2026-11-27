@@ -1,8 +1,8 @@
 # The World in One Day — Thursday 26 November 2026
 
-[![make.fun](badge.svg)](https://make.fun/bounty/news-image-20261126)
-[![rank](rank.svg)](https://make.fun/bounty/news-image-20261126)
-[![reward](reward.svg)](https://make.fun/bounty/news-image-20261126)
+[![news-26-b108-numbers](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b108-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b108-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 One image summing up the world's news of **Thursday 26 November 2026**:
 **50 stories across 10 regions** — North America, South America, Europe,
